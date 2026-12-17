@@ -1,0 +1,17 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background: radial-gradient(ellipse at 50% 0%, #1b2233 0%, #0b0e15 60%, #07090d 100%);
+  color: #e9e6df; font: 17px/1.65 "Segoe UI", system-ui, -apple-system, "Noto Sans Malayalam", "Nirmala UI", sans-serif;
+}
+a { color: #f2c46b; }
+main { flex: 1; width: 100%; max-width: 680px; margin: 0 auto; padding: 48px 24px; }
+.home { text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.mark { width: 180px; height: auto; margin-bottom: 8px; }
+h1 { font-size: 2.4rem; margin: 0.2em 0; letter-spacing: 0.02em; }
+.tagline { font-family: "Noto Sans Malayalam", "Nirmala UI", "Manjari", sans-serif; font-size: 1.35rem; color: #f2c46b; margin: 0 0 1.2em; }
+.about { color: #c9c5bc; }
+.doc h1 { font-size: 2rem; }
+.doc h2 { font-size: 1.15rem; margin-top: 1.8em; color: #f2c46b; }
+footer { text-align: center; padding: 24px; color: #8d8a84; font-size: 0.9rem; }
